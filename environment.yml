@@ -2,7 +2,7 @@ name: base
 channels:
   - defaults
 dependencies:
-  - python=3.13
+  - python=3.14.2
   - conda==25.5.1
   - setuptools
   - pip

@@ -3,7 +3,7 @@ channels:
   - defaults
 dependencies:
   - python=3.13
-  - conda==25.5.1
+  - conda==26.1.0
   - setuptools
   - pip
   - wheel
